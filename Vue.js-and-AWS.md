@@ -13,3 +13,5 @@
 
 * [How to deploy SPA to S3 using CDK in a pipeline](https://github.com/aws/aws-cdk/issues/4928)
 * [Best way to integrate with webpack](https://github.com/aws/aws-cdk/issues/1620)
+
+* [A crash course on serverless-side rendering with Vue.js, Nuxt.js and AWS Lambda](https://dev.to/adnanrahic/a-crash-course-on-serverless-side-rendering-with-vuejs-nuxtjs-and-aws-lambda-1nk4)
