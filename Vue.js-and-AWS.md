@@ -1,6 +1,15 @@
 # Deploying Vue.js to AWS
 
 * [Deploying Secure Vue.js App to AWS](https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws)
+* [An URL shortener made with Bitly API, VueJS and ChuckCSS](An URL shortener made with Bitly API, VueJS and ChuckCSS https://alpixel.github.io/bitly-vuejs/)
+
+* [Serverless examples](https://github.com/serverless/examples)
 * Static Site Deployment
   * [CDK S3 Deployment Issue](https://github.com/aws/aws-cdk/issues/4928)
   * [CDK S3 Deployment](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/static-site)
+
+* [Github Action CDK JS](https://github.com/marketplace/actions/aws-cdk-js-github-action)
+* [Nuxt.js Deployment AWS S3 Cloudfront](https://nuxtjs.org/faq/deployment-aws-s3-cloudfront/)
+
+* [How to deploy SPA to S3 using CDK in a pipeline](https://github.com/aws/aws-cdk/issues/4928)
+* [Best way to integrate with webpack](https://github.com/aws/aws-cdk/issues/1620)
