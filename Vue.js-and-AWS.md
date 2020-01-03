@@ -1,7 +1,7 @@
 # Deploying Vue.js to AWS
 
 * [Deploying Secure Vue.js App to AWS](https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws)
-* [An URL shortener made with Bitly API, VueJS and ChuckCSS](An URL shortener made with Bitly API, VueJS and ChuckCSS https://alpixel.github.io/bitly-vuejs/)
+* [An URL shortener made with Bitly API, VueJS and ChuckCSS](https://alpixel.github.io/bitly-vuejs/)
 
 * [Serverless examples](https://github.com/serverless/examples)
 * Static Site Deployment
