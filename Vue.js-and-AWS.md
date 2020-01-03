@@ -24,3 +24,4 @@
   * [A crash course on serverless-side rendering with Vue.js, Nuxt.js and AWS Lambda](https://adnanrahic.com/post/a-crash-course-on-serverless-side-rendering-with-vuejs-nuxtjs-and-aws-lambda/)
     * https://github.com/adnanrahic/serverless-side-rendering-vue-nuxt
     * https://github.com/adnanrahic/serverless-side-rendering-react-next
+  * [Lambda React SSR](https://github.com/dherault/Lambda-React-SSR)
