@@ -1,6 +1,7 @@
 # Deploying Vue.js to AWS
 
 * [An URL shortener made with Bitly API, VueJS and ChuckCSS](https://alpixel.github.io/bitly-vuejs/)
+* [https://medium.com/js-dojo/user-management-in-vue-js-with-aws-cognito-1905511b93b](https://medium.com/js-dojo/user-management-in-vue-js-with-aws-cognito-1905511b93b)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
