@@ -21,4 +21,6 @@
   * [Best way to integrate with webpack](https://github.com/aws/aws-cdk/issues/1620)
 
 * Server-side Rendering
-  * [A crash course on serverless-side rendering with Vue.js, Nuxt.js and AWS Lambda](https://dev.to/adnanrahic/a-crash-course-on-serverless-side-rendering-with-vuejs-nuxtjs-and-aws-lambda-1nk4)
+  * [A crash course on serverless-side rendering with Vue.js, Nuxt.js and AWS Lambda](https://adnanrahic.com/post/a-crash-course-on-serverless-side-rendering-with-vuejs-nuxtjs-and-aws-lambda/)
+    * https://github.com/adnanrahic/serverless-side-rendering-vue-nuxt
+    * https://github.com/adnanrahic/serverless-side-rendering-react-next
