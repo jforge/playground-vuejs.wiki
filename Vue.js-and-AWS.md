@@ -7,6 +7,7 @@
   * [Serverless examples](https://github.com/serverless/examples)
   * [AWS Amplify Vue Starter](https://github.com/jforge/aws-amplify-vue)
   * [Nuxt.js Deployment AWS S3 Cloudfront](https://nuxtjs.org/faq/deployment-aws-s3-cloudfront/)
+  * [Webanwendung mit AWS Lambda, Amazon API Gateway, Amazon S3, Amazon DynamoDB und Amazon Cognito](https://aws.amazon.com/de/getting-started/projects/build-serverless-web-app-lambda-apigateway-s3-dynamodb-cognito/module-1/)
 
 * AWS CDK
   * [CDK S3 Static Site Deployment](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/static-site)
