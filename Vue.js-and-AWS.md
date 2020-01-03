@@ -6,15 +6,13 @@
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
   * [AWS Amplify Vue Starter](https://github.com/jforge/aws-amplify-vue)
+  * [Nuxt.js Deployment AWS S3 Cloudfront](https://nuxtjs.org/faq/deployment-aws-s3-cloudfront/)
 
-* Static Site Deployment
+* AWS CDK
+  * [CDK S3 Static Site Deployment](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/static-site)
   * [CDK S3 Deployment Issue](https://github.com/aws/aws-cdk/issues/4928)
-  * [CDK S3 Deployment](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/static-site)
-
-* [Github Action CDK JS](https://github.com/marketplace/actions/aws-cdk-js-github-action)
-* [Nuxt.js Deployment AWS S3 Cloudfront](https://nuxtjs.org/faq/deployment-aws-s3-cloudfront/)
-
-* [How to deploy SPA to S3 using CDK in a pipeline](https://github.com/aws/aws-cdk/issues/4928)
-* [Best way to integrate with webpack](https://github.com/aws/aws-cdk/issues/1620)
+  * [Github Action CDK JS](https://github.com/marketplace/actions/aws-cdk-js-github-action)
+  * [How to deploy SPA to S3 using CDK in a pipeline](https://github.com/aws/aws-cdk/issues/4928)
+  * [Best way to integrate with webpack](https://github.com/aws/aws-cdk/issues/1620)
 
 * [A crash course on serverless-side rendering with Vue.js, Nuxt.js and AWS Lambda](https://dev.to/adnanrahic/a-crash-course-on-serverless-side-rendering-with-vuejs-nuxtjs-and-aws-lambda-1nk4)
