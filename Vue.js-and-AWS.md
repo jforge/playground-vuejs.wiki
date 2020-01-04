@@ -3,7 +3,8 @@
 * Vue.js projects:
   * [An URL shortener made with Bitly API, VueJS and ChuckCSS](https://alpixel.github.io/bitly-vuejs/)
   * [Build a realtime chart with Vue.js](https://hackernoon.com/build-a-realtime-chart-with-vue-js-6527ac55c315)
-  * [MQTT realtime chart client](https://github.com/NickJokic/mqtt-realtime-chart-client)
+    * [MQTT realtime chart client](https://github.com/NickJokic/mqtt-realtime-chart-client)
+  * [Course: Building a Blog with VueJS and AWS](https://tutorialedge.net/projects/building-blog-with-vuejs-aws/)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
