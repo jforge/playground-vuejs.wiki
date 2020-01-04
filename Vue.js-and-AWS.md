@@ -13,6 +13,11 @@
     * [Deploying Secure Vue.js App to AWS](https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws)
     * [Amplify Vue module](https://aws-amplify.github.io/docs/js/vue)
     * [How to Build Serverless Vue Applications with AWS Amplify](https://medium.com/@dabit3/how-to-build-serverless-vue-applications-with-aws-amplify-67d16c79e9d6)
+  * Azure
+    * [Best way to host a SPA in Azure](
+https://medium.com/medialesson/best-way-to-host-a-single-page-application-spa-in-microsoft-azure-3e70cbd075c3
+)
+   * [Hosting a Static Website on Azure with Pulumi](https://www.pulumi.com/blog/hosting-a-static-website-on-azure-with-pulumi/)
 
 * AWS CDK
   * [CDK S3 Static Site Deployment](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/static-site)
