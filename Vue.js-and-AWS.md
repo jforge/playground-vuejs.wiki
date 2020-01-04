@@ -1,7 +1,9 @@
 # Deploying Vue.js to AWS
 
-* [An URL shortener made with Bitly API, VueJS and ChuckCSS](https://alpixel.github.io/bitly-vuejs/)
-* [User management in Vue.js with AWS Cognito](https://medium.com/js-dojo/user-management-in-vue-js-with-aws-cognito-1905511b93b)
+* Vue.js projects:
+  * [An URL shortener made with Bitly API, VueJS and ChuckCSS](https://alpixel.github.io/bitly-vuejs/)
+  * [Build a realtime chart with Vue.js](https://hackernoon.com/build-a-realtime-chart-with-vue-js-6527ac55c315)
+  * [MQTT realtime chart client](https://github.com/NickJokic/mqtt-realtime-chart-client)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
@@ -9,6 +11,7 @@
   * [AWS Amplify Vue Starter](https://github.com/jforge/aws-amplify-vue)
   * [Nuxt.js Deployment AWS S3 Cloudfront](https://nuxtjs.org/faq/deployment-aws-s3-cloudfront/)
   * [Webanwendung mit AWS Lambda, Amazon API Gateway, Amazon S3, Amazon DynamoDB und Amazon Cognito](https://aws.amazon.com/de/getting-started/projects/build-serverless-web-app-lambda-apigateway-s3-dynamodb-cognito/module-1/)
+  * [User management in Vue.js with AWS Cognito](https://medium.com/js-dojo/user-management-in-vue-js-with-aws-cognito-1905511b93b)
   * AWS Amplify
     * [Deploying Secure Vue.js App to AWS](https://developer.okta.com/blog/2018/07/03/deploy-vue-app-aws)
     * [Amplify Vue module](https://aws-amplify.github.io/docs/js/vue)
