@@ -36,3 +36,6 @@ https://medium.com/medialesson/best-way-to-host-a-single-page-application-spa-in
     * https://github.com/adnanrahic/serverless-side-rendering-vue-nuxt
     * https://github.com/adnanrahic/serverless-side-rendering-react-next
   * [Lambda React SSR](https://github.com/dherault/Lambda-React-SSR)
+
+* Other Vue.js projects
+  * [Vue-powered static site generator](https://vuepress.vuejs.org/)
