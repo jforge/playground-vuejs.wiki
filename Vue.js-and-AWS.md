@@ -6,6 +6,7 @@
     * [MQTT realtime chart client](https://github.com/NickJokic/mqtt-realtime-chart-client)
   * [Chat App Vue.js](https://github.com/tqhoughton/chat-app-vuejs)
   * [Course: Building a Blog with VueJS and AWS](https://tutorialedge.net/projects/building-blog-with-vuejs-aws/)
+  * [Deploying a VuePress site with AWS Amplify](https://www.amandaquint.com/posts/2019/08/04/amplify.html)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
