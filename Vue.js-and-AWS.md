@@ -8,6 +8,7 @@
   * [Course: Building a Blog with VueJS and AWS](https://tutorialedge.net/projects/building-blog-with-vuejs-aws/)
   * [Deploying a VuePress site with AWS Amplify](https://www.amandaquint.com/posts/2019/08/04/amplify.html)
   * [Amplify Console App](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/amplify-console-app)
+  * [Real Time Chat Application with AWS Websockets](https://medium.com/swlh/real-time-chat-application-with-aws-websockets-7f06b833f02c)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
