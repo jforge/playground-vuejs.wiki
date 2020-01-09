@@ -22,6 +22,7 @@
     * [Amplify Vue module](https://aws-amplify.github.io/docs/js/vue)
     * [How to Build Serverless Vue Applications with AWS Amplify](https://medium.com/@dabit3/how-to-build-serverless-vue-applications-with-aws-amplify-67d16c79e9d6)
     * [User management in Vue.js with AWS Cognito](https://medium.com/js-dojo/user-management-in-vue-js-with-aws-cognito-1905511b93b)
+    * [Cognito Vue Bootstrap](https://awesomeopensource.com/project/wolfeidau/cognito-vue-bootstrap)
   * Azure
     * [Best way to host a SPA in Azure](
 https://medium.com/medialesson/best-way-to-host-a-single-page-application-spa-in-microsoft-azure-3e70cbd075c3
