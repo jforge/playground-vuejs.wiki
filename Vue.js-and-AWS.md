@@ -9,6 +9,7 @@
   * [Deploying a VuePress site with AWS Amplify](https://www.amandaquint.com/posts/2019/08/04/amplify.html)
   * [Amplify Console App](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/amplify-console-app)
   * [Real Time Chat Application with AWS Websockets](https://medium.com/swlh/real-time-chat-application-with-aws-websockets-7f06b833f02c)
+  * [Using Parcel in a Vue.js App](https://scotch.io/tutorials/using-parcel-in-a-vuejs-app)
 
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
