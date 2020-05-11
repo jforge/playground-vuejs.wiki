@@ -10,7 +10,7 @@
   * [Amplify Console App](https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/amplify-console-app)
   * [Real Time Chat Application with AWS Websockets](https://medium.com/swlh/real-time-chat-application-with-aws-websockets-7f06b833f02c)
   * [Using Parcel in a Vue.js App](https://scotch.io/tutorials/using-parcel-in-a-vuejs-app)
-
+  * [Vue.js and GraphQL](https://github.com/dabit3/vue-graphql-appsync)
 * Cloud-Integration
   * [Serverless examples](https://github.com/serverless/examples)
     * [Serverless-side rendering with Vue.js and Nuxt.js](https://github.com/serverless/examples/tree/master/aws-node-vue-nuxt-ssr)
